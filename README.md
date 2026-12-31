@@ -51,6 +51,8 @@ Aucune requête n'est envoyée à un serveur.
 - Icônes Lucide
 - Hébergement de la démo sur Vercel
 
+La base de l'interface a été générée avec v0, l'outil de Vercel.
+
 ## Installation
 
 Il faut Node.js 18.18 ou plus récent, et pnpm.
